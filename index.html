@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Service Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <img src="assets/logo.png" alt="Logo" class="logo-image">
+      <span class="service-name">Emergency<br>Service</span>
+    </div>
+    <div class="header-right">
+      <!-- Likes -->
+      <div class="stat-item red">
+        <img src="assets/heart.png" alt="Likes" class="stat-icon">
+        <span id="heart-count" class="value">0</span>
+      </div>
+      <!-- Coins -->
+      <div class="stat-item yellow">
+        <img src="assets/coin.png" alt="Coins" class="stat-icon">
+        <span id="coin-count" class="value">100</span>
+      </div>
+      <button class="action-button green-button">
+        <span class="value">2 Copy</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="main-banner">
+    <img src="assets/logo-dark.png" alt="" class="banner-logo">
+    <h1 class="banner-title">Emergency Service Directory</h1>
+    <p class="banner-subtitle">
+      Government Emergency Services at Your Fingertip - A Project by Government of the People's Republic of Bangladesh
+    </p>
+  </section>
+
+  <main class="content-area">
+    <!-- Service cards -->
+    <div id="service-cards-grid" class="service-cards-grid">
+      
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/emergency.png" alt="Emergency Services" class="card-icon">
+          <span class="card-title">National Emergency Number</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">National Emergency Number</p>
+        <h2 class="service-number">999</h2>
+        <p class="service-category">All</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="National Emergency Number" data-service-number="999">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/police.png" alt="Police" class="card-icon">
+          <span class="card-title">Police Helpline Number</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Police</p>
+        <h2 class="service-number">999</h2>
+        <p class="service-category">Police</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Police Helpline Number" data-service-number="999">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/fire-service.png" alt="Fire Service" class="card-icon">
+          <span class="card-title">Fire Service Number</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Fire Service</p>
+        <h2 class="service-number">999</h2>
+        <p class="service-category">Fire</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Fire Service Number" data-service-number="999">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/ambulance.png" alt="Ambulance" class="card-icon">
+          <span class="card-title">Ambulance Service</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Ambulance</p>
+        <h2 class="service-number">999</h2>
+        <p class="service-category">Health</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Ambulance Service" data-service-number="999">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/emergency.png" alt="Women and Child Helpline" class="card-icon">
+          <span class="card-title">Women & Child Helpline</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Women & Child Helpline</p>
+        <h2 class="service-number">109</h2>
+        <p class="service-category">Help</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Women & Child Helpline" data-service-number="109">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/emergency.png" alt="Anti-Corruption" class="card-icon">
+          <span class="card-title">Anti-Corruption Helpline</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Anti-Corruption</p>
+        <h2 class="service-number">106</h2>
+        <p class="service-category">Govt.</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Anti-Corruption Helpline" data-service-number="106">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/emergency.png" alt="Electricity" class="card-icon">
+          <span class="card-title">Electricity Helpline</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Electricity Outage</p>
+        <h2 class="service-number">16216</h2>
+        <p class="service-category">Electricity</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Electricity Helpline" data-service-number="16216">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/brac.png" alt="Brac" class="card-icon">
+          <span class="card-title">Brac Helpline</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Brac</p>
+        <h2 class="service-number">16445</h2>
+        <p class="service-category">NGO</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Brac Helpline" data-service-number="16445">📞 Call</button>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="card-header">
+          <img src="assets/Bangladesh-Railway.png" alt="Railway" class="card-icon">
+          <span class="card-title">Bangladesh Railway Helpline</span>
+          <span class="card-heart fa-regular">♡</span>
+        </div>
+        <p class="service-name">Bangladesh Railway</p>
+        <h2 class="service-number">163</h2>
+        <p class="service-category">Travel</p>
+        <div class="card-actions">
+          <button class="action-copy">Copy</button>
+          <button class="action-call" data-service-name="Bangladesh Railway Helpline" data-service-number="163">🕒 Call</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Call History -->
+    <aside class="call-history-sidebar">
+      <div class="history-header">
+        <h3>🕒 Call History</h3>
+        <button id="clear-history-btn" class="history-clear-btn">Clear</button>
+      </div>
+      <div id="history-list"></div>
+    </aside>
+  </main>
+
+  <!-- Message Box -->
+  <div id="message-box-overlay" style="display:none;">
+    <div class="message-box">
+      <h3 id="message-box-title"></h3>
+      <p id="message-box-text"></p>
+      <button id="message-box-ok">OK</button>
+    </div>
+  </div>
+
+  <script src="function.js"></script>
+</body>
+</html>
